@@ -12,17 +12,17 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "base"
-  "hardcaml"
-  "hardcaml_tools_config"
-  "hardcaml_waveterm"
-  "jane_rope"
-  "ppx_hardcaml"
-  "ppx_jane"
-  "ppx_rope"
-  "stdio"
-  "dune"                  {>= "3.17.0"}
-  "re"                    {>= "1.8.0"}
+  "base" {>= "v0.18~" & < "v0.19~"}
+  "hardcaml" {>= "v0.18~" & < "v0.19~"}
+  "hardcaml_tools_config" {>= "v0.18~" & < "v0.19~"}
+  "hardcaml_waveterm" {>= "v0.18~" & < "v0.19~"}
+  "jane_rope" {>= "v0.18~" & < "v0.19~"}
+  "ppx_hardcaml" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "ppx_rope" {>= "v0.18~" & < "v0.19~"}
+  "stdio" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
+  "re" {>= "1.8.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Hardcaml Verification Tools"
